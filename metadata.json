@@ -1,0 +1,7 @@
+{
+  "name": "CEREBRO",
+  "description": "An intelligent hybrid AI system designed to detect cybersecurity threats and digital misinformation using NLP and ML.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

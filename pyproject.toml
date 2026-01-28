@@ -1,0 +1,48 @@
+[tool.poetry]
+name = "cerebro"
+version = "0.1.0"
+description = "An intelligent hybrid AI system designed to detect cybersecurity threats and digital misinformation using NLP and ML."
+authors = ["Kashaf Fatima", "Rizwan Saleem"]
+packages = [{ include = "cerebro" }]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<4.0"
+streamlit = "^1.25.0"
+transformers = "^4.40.0"
+sentence-transformers = "^2.2.2"
+torch = "^2.1.0"
+faiss-cpu = "^1.7.4"
+scikit-learn = "^1.3.0"
+pandas = "^2.1.0"
+numpy = "^1.27.0"
+tqdm = "^4.66.0"
+deap = "^1.3.3"
+joblib = "^1.3.2"
+requests = "^2.34.0"
+python-dotenv = "^1.0.1"
+
+[tool.poetry.dev-dependencies]
+black = "^24.3.0"
+isort = "^6.1.0"
+mypy = "^1.5.1"
+pytest = "^7.4.0"
+
+[build-system]
+requires = ["poetry-core>=1.6.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.mypy]
+python_version = 3.11
+ignore_missing_imports = true
+strict = true
+warn_unused_configs = true
+
+[tool.black]
+line-length = 88
+target-version = ["py311"]
+
+[tool.isort]
+profile = "black"
+
+[tool.pylint]
+disable = ["C0114", "C0116"]
